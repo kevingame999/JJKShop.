@@ -49,14 +49,14 @@ public class JJKShopScreen extends Screen {
         NetworkHandler.sendToServer(new RequestShopPacket());
     }
 
-    @Override
-    public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
-        graphics.fill(0, 0, this.width, this.height, 0xB0000000);
-    }
+   @Override
+public void renderBackground(GuiGraphics graphics) {
+    graphics.fill(0, 0, this.width, this.height, 0xB0000000);
+}
 
     @Override
-    public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
-        renderBackground(graphics, mouseX, mouseY, partialTick);
+   public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+        renderBackground(graphics);
 
         graphics.fill(this.left - 1, this.top - 1, this.left + PANEL_W + 1, this.top + PANEL_H + 1, BORDER);
         graphics.fill(this.left, this.top, this.left + PANEL_W, this.top + PANEL_H, PANEL_BG);
