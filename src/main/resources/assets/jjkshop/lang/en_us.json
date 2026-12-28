@@ -1,0 +1,22 @@
+{
+  "key.categories.jjkshop": "JJK Item Shop",
+  "key.jjkshop.open": "Open Item Shop",
+  "gui.jjkshop.title": "Cursed Market",
+  "gui.jjkshop.balance": "Coins",
+  "gui.jjkshop.restock": "Restock in",
+  "gui.jjkshop.buy": "Buy",
+  "gui.jjkshop.sold_out": "Sold out",
+  "gui.jjkshop.quick_sell": "Quick Sell",
+  "gui.jjkshop.empty_hand": "Hold an item to sell it",
+  "gui.jjkshop.empty": "Waiting for the next restock...",
+  "message.jjkshop.bought": "Purchased %s x%s for %s coins",
+  "message.jjkshop.not_enough": "You do not have enough coins",
+  "message.jjkshop.out_of_stock": "That item is sold out",
+  "message.jjkshop.sold": "Sold %s x%s for %s coins",
+  "message.jjkshop.not_sellable": "That item cannot be sold here",
+  "message.jjkshop.empty_hand": "Hold an item to sell it",
+  "message.jjkshop.restocked": "The cursed market has restocked",
+  "command.jjkshop.give": "Gave %s coins to %s",
+  "command.jjkshop.set": "Set %s coins for %s",
+  "command.jjkshop.restocked": "Forced a shop restock"
+}

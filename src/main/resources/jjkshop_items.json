@@ -1,0 +1,30 @@
+{
+  "min_slots": 6,
+  "max_slots": 8,
+  "items": [
+    { "item_id": "minecraft:emerald", "buy_price": 60, "sell_price": 20, "rarity": "common", "weight": 26, "stock": 8 },
+    { "item_id": "minecraft:ender_pearl", "buy_price": 90, "sell_price": 30, "rarity": "common", "weight": 22, "stock": 6 },
+    { "item_id": "minecraft:blaze_rod", "buy_price": 75, "sell_price": 24, "rarity": "common", "weight": 20, "stock": 6 },
+    { "item_id": "minecraft:diamond", "buy_price": 120, "sell_price": 45, "rarity": "rare", "weight": 20, "stock": 4 },
+    { "item_id": "jujutsucraft:cursed_energy_crystal", "buy_price": 480, "sell_price": 150, "rarity": "rare", "weight": 14, "stock": 4 },
+    { "item_id": "minecraft:enchanted_golden_apple", "buy_price": 400, "sell_price": 120, "rarity": "epic", "weight": 8, "stock": 3 },
+    { "item_id": "minecraft:netherite_ingot", "buy_price": 650, "sell_price": 220, "rarity": "epic", "weight": 6, "stock": 2 },
+    { "item_id": "minecraft:totem_of_undying", "buy_price": 800, "sell_price": 250, "rarity": "epic", "weight": 5, "stock": 2 },
+    { "item_id": "jujutsucraft:grade_1_cursed_tool", "buy_price": 1400, "sell_price": 400, "rarity": "epic", "weight": 6, "stock": 2 },
+    { "item_id": "jujutsucraft:sukuna_finger", "buy_price": 2500, "sell_price": 700, "rarity": "legendary", "weight": 3, "stock": 1 },
+    { "item_id": "jujutsucraft:prison_realm", "buy_price": 5000, "sell_price": 1500, "rarity": "legendary", "weight": 2, "stock": 1 },
+    {
+      "combo": [
+        { "item_id": "minecraft:diamond", "count": 8 },
+        { "item_id": "minecraft:ender_pearl", "count": 4 },
+        { "item_id": "minecraft:golden_apple", "count": 2 }
+      ],
+      "display_name": "Sorcerer's Starter Kit",
+      "buy_price": 900,
+      "sell_price": 250,
+      "rarity": "epic",
+      "weight": 9,
+      "stock": 2
+    }
+  ]
+}

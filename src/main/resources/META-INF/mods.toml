@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="jjkshop"
+version="1.0.0"
+displayName="JJK Item Shop"
+authors="JJKShop"
+description='''
+A rotating cursed-market item shop for Jujutsu Craft.
+Adds a persistent coin economy, timed restocks and a Y-key shop screen.
+'''
+
+[[dependencies.jjkshop]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jjkshop]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
